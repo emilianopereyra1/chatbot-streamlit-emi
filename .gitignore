@@ -1,0 +1,21 @@
+# Archivos y carpetas a ignorar
+__pycache__/
+.env
+.venv
+.streamlit/secrets.toml
+*.pyc
+.DS_Store
+
+# Archivos de configuración temporales
+.vscode/
+.idea/
+
+# Archivos del sistema
+Thumbs.db
+
+# Entornos virtuales
+env/
+venv/
+
+# Otros
+*.zip
